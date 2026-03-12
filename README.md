@@ -52,11 +52,12 @@ El notebook incluye:
 python main.py
 ```
 
-Opciones disponibles:
-1. Ejecutar todos los tests de rendimiento
-2. Ver ejemplo de comparación
-3. Jugar contra la IA
-4. Salir
+**Menú interactivo:**
+1. **IA vs Agente Aleatorio** - Demuestra que la IA sabe ganar consistentemente contra oponente aleatorio
+2. **Jugar contra la IA** - Tú vs la IA (intenta ganarle usando Alpha-Beta)
+3. **Salir**
+
+> **Nota:** Para análisis completo de Task 2.1, 2.2 y 2.3 con gráficos y comparaciones detalladas, usa el notebook (Opción 1).
 
 ---
 
