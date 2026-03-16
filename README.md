@@ -4,6 +4,10 @@ Implementación y comparación de los algoritmos Minimax y Alpha-Beta para Conne
 
 ---
 
+# Video 
+
+[![Ver video](https://img.youtube.com/vi/lqyoMQJ1RY4/0.jpg)](https://youtu.be/lqyoMQJ1RY4)
+
 ## 📋 Estructura del Proyecto
 
 ```
